@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#061e28">
+  <title>Mothwake • A garden of chain reactions</title>
+  <link rel="icon" href="data:,">
+  <style>
+    *{box-sizing:border-box}
+    html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#061e28;color:#fff3d4}
+    body{padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}
+    main{position:relative;height:100%;width:100%;display:grid;place-items:center}
+    canvas{display:block;touch-action:none;user-select:none;-webkit-user-select:none;outline:none}
+    nav,#status,h1{position:absolute;width:1px;height:1px;clip-path:inset(50%);overflow:hidden;white-space:nowrap}
+    button{font-size:16px;touch-action:manipulation}
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Mothwake</h1>
+    <canvas aria-label="Mothwake. Tap away the pearls to burst every flower. Use arrows and Enter to play, Tab for controls, Escape to pause.">Please enable Canvas to play.</canvas>
+    <nav aria-label="Game controls"></nav>
+    <div role="status" id="status" aria-live="polite"></div>
+  </main>
+  <script src="src/browser_qa.js"></script>
+  <script src="src/garden.js"></script>
+  <script src="src/session.js"></script>
+  <script src="src/paint.js"></script>
+  <script src="src/bloom.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/view.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>
